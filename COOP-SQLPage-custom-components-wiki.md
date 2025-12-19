@@ -27,7 +27,12 @@ The following custom components had been developed as part of the COOP template 
 Disclaimer: _I am a self-taught developer. I copy and paste snippets of code found in forums or tutorials or created using AI engines. I don't even understand always what I am pasting ! A professional developer will surely be able to produce a faster and cleaner code. Your comments and suggestions are therefore welcome!_
 
 ## chart1 (link in a range bar chart)
-COOP is mainly a project management template. In a project, you have to display timelines showing the starting and ending dates of the work packages. You have often to update those dates. In sophisticated project management software programs, you can change the date by moving manually the limit of the range bar or by opening a popup form on a click on the ranger bar. **chart1** is a variant of the standard chart component, where he adds the possibility to open a sql file on a click on the ranger bar. You can choose to open, in a new tab, a facts sheet or a form to modify the starting and ending dates.
+COOP is mainly a project management template. In a project, you have to display timelines showing the starting and ending dates of the work packages. You have often to update those dates. In sophisticated project management software programs, you can change the date by moving manually the limit of the range bar or by opening a popup form on a click on the ranger bar. 
+<img width="1165" height="499" alt="Capture d’écran du 2025-12-19 12-30-37" src="https://github.com/user-attachments/assets/71516b6d-002b-4620-ad9d-09bac9821dba" />
+
+
+
+**chart1** is a variant of the standard chart component, where he adds the possibility to open a sql file on a click on the ranger bar. You can choose to open, in a new tab, a facts sheet or a form to modify the starting and ending dates.
  
 You have to call the component "chart1" instead of "chart" :
  ``` 
