@@ -18,6 +18,4 @@ You can [write your own component templates](https://sql.datapage.app/custom_com
 and place them in the `sqlpage/templates` directory.
 To override a default component, create a file with the same name AS the default component.
 If you want to start FROM an existing component, you can copy it FROM the `sqlpage/templates` directory
-in the SQLPage source code[^2].
-
-[^2]: A simple component to start FROM: https://github.com/lovasoa/SQLpage/blob/main/sqlpage/templates/code.handlebars
+in the SQLPage source code.
