@@ -20,9 +20,12 @@ To override a default component, create a file with the same name AS the default
 If you want to start FROM an existing component, you can copy it FROM the `sqlpage/templates` directory
 in the SQLPage source code.
 
-# COOP sqlpage custom components
+# COOP SQLPage custom components
 
 ## Context
+The following custom components had been developed as part of the COOP template to add features that are not available in the standard SQLPage components.
+
+Disclaimer:_ I am a self-taught developer. I copy and paste bits of code gleaned from forums or tutorials or created using AI engines. A professional developer will surely be able to produce a faster and cleaner code. Your comments and suggestions are therefore welcome!_
 
 ## chart1 (link in a rangebar chart)
 
