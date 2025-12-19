@@ -30,7 +30,7 @@ Disclaimer: _I am a self-taught developer. I copy and paste snippets of code fou
 COOP is mainly a project management template. In a project, you have to display timelines showing the starting and ending dates of the work packages. You have often to update those dates. In sophisticated project management software programs, you can change the date by moving manually the limit of the range bar or by opening a popup form on a click on the ranger bar. **chart1** is a variant of the standard chart component, where he adds the possibility to open a sql file on a click on the ranger bar. You can choose to open, in a new tab, a facts sheet or a form to modify the starting and ending dates.
  
 You have to call the component "chart1" instead of "chart" :
-
+ ``` 
 `SELECT `
     `'chart1'            AS component,`
     `'Workpackage Timeline' AS title,`
@@ -42,6 +42,7 @@ You have to call the component "chart1" instead of "chart" :
     `$date_start_mini   AS xmin,`
     `$date_end_max      AS xmax;`
 
+ ``` 
 And you have to introduce your link in the data select :
 
 ` SELECT `
