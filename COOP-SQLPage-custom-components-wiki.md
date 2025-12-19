@@ -24,7 +24,7 @@ in the SQLPage source code.
 ## Context
 The following custom components had been developed as part of the COOP template to add features that are not available in the standard SQLPage components.
 
-Disclaimer:_ I am a self-taught developer. I copy and paste bits of code gleaned from forums or tutorials or created using AI engines. A professional developer will surely be able to produce a faster and cleaner code. Your comments and suggestions are therefore welcome!_
+Disclaimer: _ I am a self-taught developer. I copy and paste bits of code gleaned from forums or tutorials or created using AI engines. A professional developer will surely be able to produce a faster and cleaner code. Your comments and suggestions are therefore welcome!_
 
 ## chart1 (link in a rangebar chart)
 
