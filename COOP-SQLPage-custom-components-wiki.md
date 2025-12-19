@@ -31,8 +31,7 @@ COOP is mainly a project management template. In a project, you have to display 
  
 You have to call the component "chart1" instead of "chart" :
 
-
-`  SELECT `
+`SELECT `
     `'chart1'            AS component,`
     `'Workpackage Timeline' AS title,`
     `'rangeBar'         AS type,`
@@ -42,7 +41,6 @@ You have to call the component "chart1" instead of "chart" :
     `'blue'             AS color,`
     `$date_start_mini   AS xmin,`
     `$date_end_max      AS xmax;`
-
 
 And you have to introduce your link in the data select :
 
