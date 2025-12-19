@@ -3,9 +3,8 @@
 
 ## SQLPage component templates
 
-SQLPage templates are handlebars[^1] files that are used to render the results of SQL queries.
+SQLPage templates are [handlebars](https://handlebarsjs.com/) files that are used to render the results of SQL queries.
 
-[^1]: https://handlebarsjs.com/
 
 ### Default components
 
