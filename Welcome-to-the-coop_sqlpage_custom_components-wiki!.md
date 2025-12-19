@@ -1,17 +1,18 @@
 
+#Intro
 
-# SQLPage component templates
+## SQLPage component templates
 
 SQLPage templates are handlebars[^1] files that are used to render the results of SQL queries.
 
 [^1]: https://handlebarsjs.com/
 
-## Default components
+### Default components
 
 SQLPage comes with a set of default[^2] components that you can use without having to write any code.
 These are documented on https://sql.datapage.app/components.sql
 
-## Custom components
+### Custom components
 
 You can [write your own component templates](https://sql.datapage.app/custom_components.sql)
 and place them in the `sqlpage/templates` directory.
