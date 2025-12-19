@@ -33,7 +33,6 @@ You have to call the component "chart1" instead of "chart" :
 
 `SELECT `
     `'chart1'            AS component,`
-
     `'Workpackage Timeline' AS title,`
 
     `'rangeBar'         AS type,`
