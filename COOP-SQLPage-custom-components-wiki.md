@@ -44,7 +44,7 @@ You have to call the component "chart1" instead of "chart" :
 
  ``` 
 And you have to introduce your link in the data select :
-
+ ``` 
 ` SELECT `
     `w.workpackage_name                       AS series,`
     `w.workpackage_name  ||'    Planififié'    AS label,`
@@ -57,7 +57,7 @@ And you have to introduce your link in the data select :
   `WHERE p.project_id=$project_id::INTEGER`
   `ORDER BY w.workpackage_date_start_scheduled ASC;`
 
-
+ ``` 
 
 
 
