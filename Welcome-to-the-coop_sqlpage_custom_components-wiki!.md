@@ -9,7 +9,7 @@ SQLPage templates are handlebars[^1] files that are used to render the results o
 
 ### Default components
 
-SQLPage comes with a set of default[^2] components that you can use without having to write any code.
+SQLPage comes with a set of default components that you can use without having to write any code.
 These are documented on https://sql.datapage.app/components.sql
 
 ### Custom components
