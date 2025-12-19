@@ -32,7 +32,7 @@ COOP is mainly a project management template. In a project, you have to display 
 You have to call the component "chart1" instead of "chart" :
  ``` 
 `SELECT `
-    **`'chart1'            AS component,**`
+    `'**chart1**'            AS component,`
     `'Workpackage Timeline' AS title,`
     `'rangeBar'         AS type,`
     `TRUE               AS time,`
