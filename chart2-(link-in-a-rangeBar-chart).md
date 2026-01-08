@@ -1,4 +1,4 @@
-chart2 (link in a rangeBar chart) [link to the files](https://github.com/SebastiendOrnano/coop_sqlpage_custom_components/tree/main/chart2)
+[link to the templates :rangeBar chart2](https://github.com/SebastiendOrnano/coop_sqlpage_custom_components/tree/main/chart2)
 
 **chart2** is a variant of chart1. It was develop for a timeline where the rangeBar were very short. So it was tricky to click on the rangeBar. With chart2, it is possible to click on the labels of the y-axis.
 
