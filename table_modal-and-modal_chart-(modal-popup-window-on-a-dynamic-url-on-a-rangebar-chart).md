@@ -3,11 +3,7 @@
 
 
 
-
-
-
-
-## table1 and modal_chart (modal popup window on a dynamic url on a rangebar chart) [link to the files](https://github.com/SebastiendOrnano/coop_sqlpage_custom_components/tree/main/modal_chart)
+table_modal and modal_chart (modal popup window on a dynamic url on a rangebar chart) [link to the files](https://github.com/SebastiendOrnano/coop_sqlpage_custom_components/tree/main/modal_chart)
 
 In the sql file, modal_chart with no embed property will be called before chart1 :
 
