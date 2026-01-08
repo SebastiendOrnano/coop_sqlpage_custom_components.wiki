@@ -16,7 +16,7 @@ SELECT
     TRUE as large;
 
 SELECT 
-    'chart1'            AS component,
+    'chart_modal'            AS component,
     'Workpackage Timeline' AS title,
     'rangeBar'         AS type,
     TRUE               AS time,
@@ -41,6 +41,39 @@ SELECT
 
  ``` 
 
+chart_modal is based on chart1 but the events section is modified to open a popup window :
+
+in chart 1 :
+ ``` 
+events: {
+  dataPointSelection: function(event, chartContext, config) {
+    const key = `${config.seriesIndex}:${config.dataPointIndex}`;
+    const link = linksLookup[key];
+    if (!link) return;
+    try {
+      window.open(link, "_blank", "noopener");
+    } catch (err) {
+      window.location.href = link;
+    }
+  }
+}
+ ``` 
+in chart_modal :
+
+ ``` 
+events: {
+  dataPointSelection: function(event, chartContext, config) {
+    const key = `${config.seriesIndex}:${config.dataPointIndex}`;
+    const link = linksLookup[key];
+    if (!link) return;
+    try {
+      window.open(link, "_blank", "noopener");
+    } catch (err) {
+      window.location.href = link;
+    }
+  }
+}
+ ``` 
 
 
 
