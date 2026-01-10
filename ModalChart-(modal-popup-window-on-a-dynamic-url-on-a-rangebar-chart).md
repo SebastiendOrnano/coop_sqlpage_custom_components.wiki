@@ -48,4 +48,5 @@ chart_modal is based on chart1 but the events section is modified to open a popu
 
 
 
+<img width="1148" height="548" alt="Capture d’écran du 2026-01-10 19-37-36" src="https://github.com/user-attachments/assets/58df3b1f-65a0-445d-9fde-30c42f7f0583" />
 
