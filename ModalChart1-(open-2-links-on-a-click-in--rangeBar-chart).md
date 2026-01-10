@@ -1,7 +1,7 @@
-[ModalChart1 (open 2 links on a click in  rangeBar chart)text](https://github.com/SebastiendOrnano/coop_sqlpage_custom_components/tree/main/ChartModal1)
+[ModalChart1 (open 2 links on a click in  rangeBar chart)](https://github.com/SebastiendOrnano/coop_sqlpage_custom_components/tree/main/ChartModal1)
 
 This custum component conbines chart2 and ModalChart : 
-* a click on a rangeBar opens a file in a popup window (from the link1)
+* a click on a rangeBar opens a file in a popup window (from the link1) ; typically, it is useful on a timeline chart, when you want to modify quickly the starting or the duration of a sequence.
 * a click on the labels on the y axis opens a file (from the link1)
 
 a short script has to be added at the end of the child file which open in the popup window.
