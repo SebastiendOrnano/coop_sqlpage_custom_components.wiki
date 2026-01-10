@@ -1,4 +1,4 @@
-[link to the templates : table_modal and modal_chart](https://github.com/SebastiendOrnano/coop_sqlpage_custom_components/tree/main/modal_chart)
+[link to the templates : table_modal and modal_chart](https://github.com/SebastiendOrnano/coop_sqlpage_custom_components/tree/main/ModalChart)
 
 In the sql file, modal_chart with no embed property will be called before chart1 :
 
