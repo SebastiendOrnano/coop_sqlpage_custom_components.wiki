@@ -52,4 +52,7 @@ FROM project_workpackage AS w
 left join (SELECT project_id FROM project) AS p
 on w.project_id=p.project_id
 WHERE p.project_id=$project_id::INTEGER AND w.workpackage_date_start_actual IS NOT NULL AND w.workpackage_date_end_actual IS NOT NULL;
+
+
 ```
+<img width="879" height="535" alt="Capture d’écran du 2026-01-10 19-35-19" src="https://github.com/user-attachments/assets/73a2cd6e-d938-4213-b35a-5cf4cf7f0be2" />
