@@ -1,4 +1,4 @@
-[link to the templates : table_modal and modal_chart](https://github.com/SebastiendOrnano/coop_sqlpage_custom_components/tree/main/ModalChart)
+[link to the templates : table_modal and modal_chart](https://github.com/SebastiendOrnano/coop_sqlpage_custom_components/tree/main/ChartModal)
 
 ModalChart is a combination of 2 SQLpage custom components and a small script: 
 
